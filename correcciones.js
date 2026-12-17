@@ -104,7 +104,8 @@ window.AMA_CORRECCIONES = {
   "Ancho de pasillo requerido": "3,100 / 3,200 mm",
   "Motor": "Eléctrico AC",
   "Capacidad": "1,500 kg (3,300 lb)",
-  "_nombre": "Montacargas Eléctrico Retráctil 1.5 Ton, Elevación 6 m, Nuevo – STMA OPD15-60S"
+  "_nombre": "Montacargas Eléctrico Retráctil 1.5 Ton, Elevación 6 m, Nuevo – STMA OPD15-60S",
+  "_disp": false
  },
  "15": {
   "Montaje": null,
@@ -195,7 +196,8 @@ window.AMA_CORRECCIONES = {
   "Notas": "Se venden para refacciones: una inoperable y otra solo para partes. Pregunta por la pieza que necesitas (motor, bombas, motor de giro, cabina, pluma, brazo, orugas, radiador, cucharón).",
   "_qty": 2,
   "_comentario": "2026-11-18: una sola ficha para las 2 Cat 349D L (51 inoperable y 52 solo partes), a pedido del usuario. La fila 52 de la hoja no se publica (no tiene producto en index.html).",
-  "_nombre": "Excavadora Caterpillar 349D L para Refacciones (2 Unidades)"
+  "_nombre": "Excavadora Caterpillar 349D L para Refacciones (2 Unidades)",
+  "_disp": false
  },
  "26": {
   "_nombre": "Generador de Emergencia a Gas LP / Natural 10 a 14 kW Nuevo – ApexGen AP 10 / AP 14"
@@ -240,6 +242,12 @@ window.AMA_CORRECCIONES = {
   "_disp": false
  },
  "70": {
+  "_disp": false
+ },
+ "52": {
+  "_disp": false
+ },
+ "46": {
   "_disp": false
  }
 };
