@@ -95,7 +95,8 @@ window.AMA_CORRECCIONES = {
  },
  "27": {
   "Peso operativo": null,
-  "_nombre": "Montacargas Todo Terreno 4x4 Diésel 3.5 Ton Nuevo – Terramax ZY-35A"
+  "_nombre": "Montacargas Todo Terreno 4x4 Diésel 3.5 Ton Nuevo – Terramax ZY-35A",
+  "_disp": false
  },
  "7": {
   "Radio de giromínimo": null,
@@ -231,5 +232,14 @@ window.AMA_CORRECCIONES = {
  },
  "65": {
   "_nombre": "Miniexcavadora 1 Ton con Motor Kubota Nueva – SDLANCH LE20"
+ },
+ "64": {
+  "_disp": false
+ },
+ "67": {
+  "_disp": false
+ },
+ "70": {
+  "_disp": false
  }
 };
