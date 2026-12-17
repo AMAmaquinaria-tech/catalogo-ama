@@ -79,7 +79,8 @@ window.AMA_CORRECCIONES = {
   "Dimensiones (L×An×Al)": null,
   "Compatibilidad": "Cat 301 y miniexcavadoras similares",
   "Piezas por lote": "8",
-  "Cantidad": "2 lotes (16 piezas)"
+  "Cantidad": "2 lotes (16 piezas)",
+  "_qty": 2
  },
  "8": {
   "_disp": false,
@@ -160,7 +161,8 @@ window.AMA_CORRECCIONES = {
  },
  "41": {
   "Hidráulico auxiliar": "Sí",
-  "Dimensiones (L×An×Al)": "2,691 × 1,240 × 1,548 mm"
+  "Dimensiones (L×An×Al)": "2,691 × 1,240 × 1,548 mm",
+  "_qty": 1
  },
  "43": {
   "Control": "Joystick",
