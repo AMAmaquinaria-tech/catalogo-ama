@@ -22,3 +22,155 @@
     X-Robots-Tag = "noindex"
     Cache-Control = "public, max-age=0, must-revalidate"
     Content-Type = "text/csv; charset=utf-8"
+
+# Nombres nuevos de los equipos (2026-12-17): las direcciones viejas llevan a las nuevas
+[[redirects]]
+  from = "/equipos/generador-apex-de-reserva-glp-gn-ap-10-ap-14/*"
+  to = "/equipos/generador-de-emergencia-a-gas-lp-natural-10-a-14-kw-nuevo-apexgen-ap-10-ap-14/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/equipos/planta-de-luz-ashita-gfs-125-125-kva/*"
+  to = "/equipos/planta-de-luz-diesel-125-kva-trifasica-silenciosa-nueva-ashita-gfs-125/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/equipos/montacargas-energy-cpc35-diesel/*"
+  to = "/equipos/montacargas-diesel-3-5-ton-nuevo-energy-cpc35/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/equipos/montacargas-electrico-stma-opd15-60s/*"
+  to = "/equipos/montacargas-electrico-retractil-1-5-ton-elevacion-6-m-nuevo-stma-opd15-60s/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/equipos/montacargas-todo-terreno-terramax-zy-35a-4x4/*"
+  to = "/equipos/montacargas-todo-terreno-4x4-diesel-3-5-ton-nuevo-terramax-zy-35a/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/equipos/montacargas-electrico-starvox-cpd-20/*"
+  to = "/equipos/montacargas-electrico-2-ton-nuevo-2026-starvox-cpd-20/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/equipos/minicargador-sdlool-sl323w/*"
+  to = "/equipos/minicargador-compacto-sobre-llantas-a-gasolina-13-5-hp-nuevo-sdlool-sl323w/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/equipos/cargador-frontal-accodr-zl939-9/*"
+  to = "/equipos/cargador-frontal-4x4-diesel-105-hp-cucharon-1-m-nuevo-2026-accodr-zl939-9/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/equipos/retroexcavadora-kinway-kw-420k/*"
+  to = "/equipos/retroexcavadora-diesel-114-hp-con-cucharon-4-en-1-nueva-2026-kinway-kw-420k/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/equipos/retroexcavadora-kinway-kw-420k-4x4-con-motor-cummins/*"
+  to = "/equipos/retroexcavadora-4x4-con-motor-cummins-100-hp-nueva-2026-kinway-kw-420k/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/equipos/retroexcavadora-caterpillar-424-2021/*"
+  to = "/equipos/retroexcavadora-caterpillar-424-usada-2021-con-cabina-cerrada/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/equipos/minicargador-sl380-sobre-orugas/*"
+  to = "/equipos/minicargador-sobre-orugas-a-gasolina-23-hp-nuevo-sdlool-sl380/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/equipos/minicargador-sdlool-ssl1300-sobre-orugas/*"
+  to = "/equipos/minicargador-sobre-orugas-diesel-con-motor-yanmar-27-hp-nuevo-sdlool-ssl1300/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/equipos/minicargador-sdlool-ssl1300-sobre-orugas-motor-kubota/*"
+  to = "/equipos/minicargador-sobre-orugas-diesel-con-motor-kubota-nuevo-sdlool-ssl1300/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/equipos/minicargador-sdlanch-ssl60-sobre-orugas/*"
+  to = "/equipos/minicargador-sobre-orugas-a-gasolina-15-hp-nuevo-sdlanch-ssl60/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/equipos/excavadora-caterpillar-320d2/*"
+  to = "/equipos/excavadora-caterpillar-320d2-de-20-ton-usada-2013/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/equipos/excavadora-caterpillar-349d-l-para-partes/*"
+  to = "/equipos/excavadora-caterpillar-349d-l-para-refacciones-2-unidades/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/equipos/rodillo-doble-furd-fyl-6000nor-3-ton/*"
+  to = "/equipos/rodillo-compactador-doble-tambor-3-ton-diesel-nuevo-furd-fyl-6000nor/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/equipos/rodillo-doble-furd-fyl-3000pro-diesel-1-5-ton/*"
+  to = "/equipos/rodillo-compactador-doble-tambor-1-5-ton-diesel-nuevo-furd-fyl-3000pro/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/equipos/rodillo-doble-furd-fyl-3000pro-gasolina-1-5-ton/*"
+  to = "/equipos/rodillo-compactador-doble-tambor-1-5-ton-a-gasolina-nuevo-furd-fyl-3000pro/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/equipos/miniexcavadora-vicsec-vc15d/*"
+  to = "/equipos/miniexcavadora-1-5-ton-diesel-con-pulgar-y-hoja-nueva-vicsec-vc15d/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/equipos/miniexcavadora-vicsec-18/*"
+  to = "/equipos/miniexcavadora-1-8-ton-diesel-3-cilindros-nueva-vicsec-18/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/equipos/miniexcavadora-vicsec-13cd/*"
+  to = "/equipos/miniexcavadora-1-ton-diesel-nueva-vicsec-13cd/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/equipos/miniexcavadora-sdlanch-le20-motor-kubota/*"
+  to = "/equipos/miniexcavadora-1-ton-con-motor-kubota-nueva-sdlanch-le20/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/equipos/lote-de-accesorios-giyi-gya-8-para-miniexcavadora/*"
+  to = "/equipos/kit-de-8-aditamentos-para-miniexcavadora-nuevo-giyi-gya-8/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/equipos/garra-curva-para-troncos-giyi-clg72/*"
+  to = "/equipos/garra-para-troncos-de-72-in-para-minicargador-nueva-giyi-clg72/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/equipos/martillo-hidraulico-sdch750/*"
+  to = "/equipos/martillo-hidraulico-para-excavadora-de-6-a-8-ton-nuevo-sdch750/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/equipos/martillo-hidraulico-sdch450/*"
+  to = "/equipos/martillo-hidraulico-para-miniexcavadora-de-1-2-a-3-ton-nuevo-sdch450/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/equipos/martillo-hidraulico-jw400s/*"
+  to = "/equipos/martillo-hidraulico-para-miniexcavadora-y-minicargador-nuevo-jw400s/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/equipos/kit-mangueras-para-martillo/*"
+  to = "/equipos/kit-de-mangueras-para-martillo-hidraulico-nuevo/"
+  status = 301
+  force = true
