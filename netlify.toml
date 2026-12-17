@@ -76,7 +76,7 @@
   force = true
 [[redirects]]
   from = "/equipos/retroexcavadora-caterpillar-424-2021/*"
-  to = "/equipos/retroexcavadora-caterpillar-424-usada-2021-con-cabina-cerrada/"
+  to = "/equipos/retroexcavadora-caterpillar-424-usada-2021-1-000-horas-cabina-cerrada/"
   status = 301
   force = true
 [[redirects]]
@@ -172,5 +172,10 @@
 [[redirects]]
   from = "/equipos/kit-mangueras-para-martillo/*"
   to = "/equipos/kit-de-mangueras-para-martillo-hidraulico-nuevo/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/equipos/retroexcavadora-caterpillar-424-usada-2021-con-cabina-cerrada/*"
+  to = "/equipos/retroexcavadora-caterpillar-424-usada-2021-1-000-horas-cabina-cerrada/"
   status = 301
   force = true

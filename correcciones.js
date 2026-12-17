@@ -215,7 +215,7 @@ window.AMA_CORRECCIONES = {
   "_nombre": "Retroexcavadora 4x4 con Motor Cummins 100 HP Nueva 2026 – KINWAY KW-420K"
  },
  "61": {
-  "_nombre": "Retroexcavadora Caterpillar 424 Usada 2021 con Cabina Cerrada"
+  "_nombre": "Retroexcavadora Caterpillar 424 Usada 2021, 1,000 Horas, Cabina Cerrada"
  },
  "59": {
   "_nombre": "Minicargador sobre Orugas Diésel con Motor Kubota Nuevo – SDLOOL SSL1300"
