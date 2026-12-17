@@ -439,7 +439,7 @@ a.trust-item:hover strong,a.trust-item:hover{color:#fff;text-decoration:underlin
 </div>
 <div class="rg-banner" id="rgBanner" hidden>
   <div class="t"><strong>Aditamentos de regalo con tu miniexcavadora</strong><br>Llévate gratis un kit de 8 aditamentos (enganche rápido, ripper, rastrillo, garra, ahoyador y 3 cucharones) al comprar cualquier miniexcavadora
-    <small id="rgQuedan">Hasta agotar existencias</small></div>
+    <small id="rgQuedan">Válido hasta el 23 de diciembre o hasta agotar existencias</small></div>
   <button onclick="rgSoloMinis()">Ver miniexcavadoras</button>
 </div>
 <div class="trust-bar">
@@ -750,16 +750,18 @@ function bfPromo(p){return BF_ACTIVO&&p.disp!==false?BUEN_FIN.promo[p.id]||null:
 function bfTexto(t){return t==='ambas'?'<b>10%</b> contado o <b>3 MSI</b>':'<b>3 MSI</b>';}
 function bfSoloPromo(){bfFiltro=!bfFiltro;const b=document.querySelector('#bfBanner button');if(b)b.textContent=bfFiltro?'Ver todos los equipos':'Ver equipos en promoción';renderProducts();document.querySelector('.controls').scrollIntoView({behavior:'smooth'});}
 // ===== Promoción: aditamentos de regalo =====
-// El kit (id 39) va de regalo con cualquier miniexcavadora disponible. Se apaga sola cuando el kit queda disp:false; o pon activo:false.
-const REGALO={activo:true,kit:39};
+// El kit (id 39) va de regalo con cualquier miniexcavadora disponible. Se apaga sola al pasar «hasta» (hora de México)
+// o cuando el kit queda disp:false; o pon activo:false. Vista previa después de la fecha: ?rg=1
+const REGALO={activo:true,kit:39,hasta:'2026-12-23T23:59:59-06:00'};
 function rgKit(){return PRODUCTS.find(x=>x.id===REGALO.kit);}
-function rgActivo(){const k=rgKit();return REGALO.activo&&!!k&&k.disp!==false;}
+function rgActivo(){const k=rgKit();let pre=false;try{pre=new URLSearchParams(location.search).get('rg')==='1';}catch(e){}
+  return REGALO.activo&&!!k&&k.disp!==false&&(pre||Date.now()<=Date.parse(REGALO.hasta));}
 function rgPromo(p){return rgActivo()&&p.disp!==false&&/^Miniexcavadora/i.test(p.name);}
 let rgFiltro=false;
 function rgSoloMinis(){rgFiltro=!rgFiltro;const b=document.querySelector('#rgBanner button');if(b)b.textContent=rgFiltro?'Ver todos los equipos':'Ver miniexcavadoras';renderProducts();document.querySelector('.controls').scrollIntoView({behavior:'smooth'});}
 function rgBloque(p){
-  if(rgPromo(p))return `<div class="det-rg"><strong>Promoción: aditamentos de regalo</strong><br>Con esta miniexcavadora te llevas <strong>gratis</strong> un kit de 8 aditamentos: enganche rápido, ripper, rastrillo, garra, ahoyador y 3 cucharones. <a href="#ref-${REGALO.kit}" onclick="event.preventDefault();openDetail(${REGALO.kit})">Ver el kit</a><small>Hasta agotar existencias. Un kit por miniexcavadora.</small></div>`;
-  if(p.id===REGALO.kit&&rgActivo())return '<div class="det-rg"><strong>Gratis con tu miniexcavadora</strong><br>Este kit va de regalo al comprar cualquier miniexcavadora del catálogo. También se vende por separado.<small>Hasta agotar existencias.</small></div>';
+  if(rgPromo(p))return `<div class="det-rg"><strong>Promoción: aditamentos de regalo</strong><br>Con esta miniexcavadora te llevas <strong>gratis</strong> un kit de 8 aditamentos: enganche rápido, ripper, rastrillo, garra, ahoyador y 3 cucharones. <a href="#ref-${REGALO.kit}" onclick="event.preventDefault();openDetail(${REGALO.kit})">Ver el kit</a><small>Válido hasta el 23 de diciembre o hasta agotar existencias. Un kit por miniexcavadora.</small></div>`;
+  if(p.id===REGALO.kit&&rgActivo())return '<div class="det-rg"><strong>Gratis con tu miniexcavadora</strong><br>Este kit va de regalo al comprar cualquier miniexcavadora del catálogo. También se vende por separado.<small>Válido hasta el 23 de diciembre o hasta agotar existencias.</small></div>';
   return '';}
 const OCULTAR_NO_DISPONIBLES=true; // true = los equipos con disp:false no se muestran en la página
 function setCategory(cat){
@@ -781,7 +783,7 @@ function filterProducts(){currentSearch=document.getElementById('searchInput').v
   clearTimeout(busquedaGA); if(currentSearch.trim().length>2) busquedaGA=setTimeout(()=>medir('search',{search_term:currentSearch.trim()}),1500);}
 function renderProducts(){
   const grid=document.getElementById('productGrid');
-  const rgb=document.getElementById('rgBanner'); if(rgb){rgb.hidden=!rgActivo(); const k=rgKit(); const q=document.getElementById('rgQuedan'); if(q&&k)q.textContent='Hasta agotar existencias: quedan '+k.qty+' kit'+(k.qty===1?'':'s')+'. Un kit por miniexcavadora.';}
+  const rgb=document.getElementById('rgBanner'); if(rgb){rgb.hidden=!rgActivo(); const k=rgKit(); const q=document.getElementById('rgQuedan'); if(q&&k)q.textContent='Válido hasta el 23 de diciembre o hasta agotar existencias: quedan '+k.qty+' kit'+(k.qty===1?'':'s')+'. Un kit por miniexcavadora.';}
   const base=PRODUCTS.filter(p=>{
     const mc=currentCategory==='Todos'||p.cat===currentCategory;
     const ms=!currentSearch||p.name.toLowerCase().includes(currentSearch)||p.cat.toLowerCase().includes(currentSearch)||

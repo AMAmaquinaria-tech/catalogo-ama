@@ -92,7 +92,7 @@ footer a{color:#ddd;margin:0 6px}
   <h1>Kit de 8 Aditamentos para Miniexcavadora Nuevo – GIYI GYA-8</h1>
   <div class="sub">Ref. 39 · Nuevo · Aditamentos</div>
   <div class="bfp" id="bfp"><img src="/img/buen-fin.webp" alt="Buen Fin"><div><b class="am">Buen Fin · del 12 al 20 de noviembre</b><br><b>10% de descuento</b> pagando de contado <b>o 3 meses sin intereses</b> con tarjetas de crédito participantes.<small>MSI con Citibanamex, Inbursa, Nu, Santander, Falabella, Banco Plata, DiDi y Stori. No aplica con tarjetas de débito. Promociones no acumulables. Válido del 12 al 20 de noviembre de 2026 o hasta agotar existencias. Precios con IVA incluido.</small></div></div>
-  <div class="rgp"><b>Gratis con tu miniexcavadora</b><br>Este kit va de regalo al comprar cualquier miniexcavadora del catálogo. También se vende por separado.<small>Hasta agotar existencias.</small></div>
+  <div class="rgp" id="rgp"><b>Gratis con tu miniexcavadora</b><br>Este kit va de regalo al comprar cualquier miniexcavadora del catálogo. También se vende por separado.<small>Válido hasta el 23 de diciembre o hasta agotar existencias.</small></div>
   <div class="vendido" id="vendido">Este equipo ya se vendió. <a href="/">Ver equipos disponibles</a> o escríbenos: conseguimos uno similar.</div>
   <div class="grid">
     <div>
@@ -122,10 +122,11 @@ footer a{color:#ddd;margin:0 6px}
 <script src="/correcciones.js"></script>
 <script src="/fichas-en-vivo.js"></script>
 <script>
-const EQ={"id": 39, "name": "Kit de 8 Aditamentos para Miniexcavadora Nuevo – GIYI GYA-8", "cat": "Aditamentos", "rg": "kit", "vend": {"mauricio": {"tel": "527971036762", "display": "797 103 6762", "nombre": "Mauricio Rojas"}}, "def": {"tel": "524422004002", "display": "(442) 200 4002", "nombre": "AMA Maquinaria"}};
+const EQ={"id": 39, "name": "Kit de 8 Aditamentos para Miniexcavadora Nuevo – GIYI GYA-8", "cat": "Aditamentos", "rg": "kit", "rgHasta": "2026-12-23T23:59:59-06:00", "vend": {"mauricio": {"tel": "527971036762", "display": "797 103 6762", "nombre": "Mauricio Rojas"}}, "def": {"tel": "524422004002", "display": "(442) 200 4002", "nombre": "AMA Maquinaria"}};
 const CONTACTO=(function(){try{const c=(new URLSearchParams(location.search).get('v')||'').toLowerCase().trim();if(c&&EQ.vend[c])return Object.assign({code:c},EQ.vend[c]);}catch(e){}return EQ.def;})();
 function medir(ev,d){try{gtag('event',ev,Object.assign({vendedor:CONTACTO.code||'principal'},d||{}));}catch(e){} metaEvento(ev,d);}
 (function(){let on=false;try{on=new URLSearchParams(location.search).get('bf')==='1';}catch(e){}const t=Date.now();if(on||(t>=Date.parse('2026-11-12T00:00:00-06:00')&&t<=Date.parse('2026-11-20T23:59:59-06:00')))document.documentElement.classList.add('bf-on');})();
+if(EQ.rgHasta&&Date.now()>Date.parse(EQ.rgHasta)){const b=document.getElementById('rgp');if(b)b.remove();EQ.rg='';}   // la promoción se apaga sola
 const ITEM={item_id:'AMA-'+EQ.id,item_name:EQ.name,item_category:EQ.cat};
 document.querySelectorAll('a[href*="wa.me/524422004002"]').forEach(a=>a.href=a.href.replace('524422004002',CONTACTO.tel));
 document.querySelectorAll('a[href^="tel:"]').forEach(a=>a.href='tel:+'+CONTACTO.tel);

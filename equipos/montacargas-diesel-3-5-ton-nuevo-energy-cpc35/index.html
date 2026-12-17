@@ -122,10 +122,11 @@ footer a{color:#ddd;margin:0 6px}
 <script src="/correcciones.js"></script>
 <script src="/fichas-en-vivo.js"></script>
 <script>
-const EQ={"id": 6, "name": "Montacargas Diésel 3.5 Ton Nuevo – Energy CPC35", "cat": "Montacargas", "rg": "", "vend": {"mauricio": {"tel": "527971036762", "display": "797 103 6762", "nombre": "Mauricio Rojas"}}, "def": {"tel": "524422004002", "display": "(442) 200 4002", "nombre": "AMA Maquinaria"}};
+const EQ={"id": 6, "name": "Montacargas Diésel 3.5 Ton Nuevo – Energy CPC35", "cat": "Montacargas", "rg": "", "rgHasta": "2026-12-23T23:59:59-06:00", "vend": {"mauricio": {"tel": "527971036762", "display": "797 103 6762", "nombre": "Mauricio Rojas"}}, "def": {"tel": "524422004002", "display": "(442) 200 4002", "nombre": "AMA Maquinaria"}};
 const CONTACTO=(function(){try{const c=(new URLSearchParams(location.search).get('v')||'').toLowerCase().trim();if(c&&EQ.vend[c])return Object.assign({code:c},EQ.vend[c]);}catch(e){}return EQ.def;})();
 function medir(ev,d){try{gtag('event',ev,Object.assign({vendedor:CONTACTO.code||'principal'},d||{}));}catch(e){} metaEvento(ev,d);}
 (function(){let on=false;try{on=new URLSearchParams(location.search).get('bf')==='1';}catch(e){}const t=Date.now();if(on||(t>=Date.parse('2026-11-12T00:00:00-06:00')&&t<=Date.parse('2026-11-20T23:59:59-06:00')))document.documentElement.classList.add('bf-on');})();
+if(EQ.rgHasta&&Date.now()>Date.parse(EQ.rgHasta)){const b=document.getElementById('rgp');if(b)b.remove();EQ.rg='';}   // la promoción se apaga sola
 const ITEM={item_id:'AMA-'+EQ.id,item_name:EQ.name,item_category:EQ.cat};
 document.querySelectorAll('a[href*="wa.me/524422004002"]').forEach(a=>a.href=a.href.replace('524422004002',CONTACTO.tel));
 document.querySelectorAll('a[href^="tel:"]').forEach(a=>a.href='tel:+'+CONTACTO.tel);
