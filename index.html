@@ -438,7 +438,7 @@ a.trust-item:hover strong,a.trust-item:hover{color:#fff;text-decoration:underlin
   <button onclick="bfSoloPromo()">Ver equipos en promoción</button>
 </div>
 <div class="rg-banner" id="rgBanner" hidden>
-  <div class="t"><strong>Aditamentos de regalo con tu miniexcavadora</strong><br>Llévate gratis un kit de 8 aditamentos GIYI GYA-8 al comprar cualquier miniexcavadora
+  <div class="t"><strong>Aditamentos de regalo con tu miniexcavadora</strong><br>Llévate gratis un kit de 8 aditamentos (enganche rápido, ripper, rastrillo, garra, ahoyador y 3 cucharones) al comprar cualquier miniexcavadora
     <small id="rgQuedan">Hasta agotar existencias</small></div>
   <button onclick="rgSoloMinis()">Ver miniexcavadoras</button>
 </div>
@@ -758,7 +758,7 @@ function rgPromo(p){return rgActivo()&&p.disp!==false&&/^Miniexcavadora/i.test(p
 let rgFiltro=false;
 function rgSoloMinis(){rgFiltro=!rgFiltro;const b=document.querySelector('#rgBanner button');if(b)b.textContent=rgFiltro?'Ver todos los equipos':'Ver miniexcavadoras';renderProducts();document.querySelector('.controls').scrollIntoView({behavior:'smooth'});}
 function rgBloque(p){
-  if(rgPromo(p))return `<div class="det-rg"><strong>Promoción: aditamentos de regalo</strong><br>Con esta miniexcavadora te llevas <strong>gratis</strong> el kit de 8 aditamentos GIYI GYA-8. <a href="#ref-${REGALO.kit}" onclick="event.preventDefault();openDetail(${REGALO.kit})">Ver el kit</a><small>Hasta agotar existencias. Un kit por miniexcavadora.</small></div>`;
+  if(rgPromo(p))return `<div class="det-rg"><strong>Promoción: aditamentos de regalo</strong><br>Con esta miniexcavadora te llevas <strong>gratis</strong> un kit de 8 aditamentos: enganche rápido, ripper, rastrillo, garra, ahoyador y 3 cucharones. <a href="#ref-${REGALO.kit}" onclick="event.preventDefault();openDetail(${REGALO.kit})">Ver el kit</a><small>Hasta agotar existencias. Un kit por miniexcavadora.</small></div>`;
   if(p.id===REGALO.kit&&rgActivo())return '<div class="det-rg"><strong>Gratis con tu miniexcavadora</strong><br>Este kit va de regalo al comprar cualquier miniexcavadora del catálogo. También se vende por separado.<small>Hasta agotar existencias.</small></div>';
   return '';}
 const OCULTAR_NO_DISPONIBLES=true; // true = los equipos con disp:false no se muestran en la página
