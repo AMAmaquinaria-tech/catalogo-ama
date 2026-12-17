@@ -210,7 +210,7 @@ const CONTACTO=(function(){
 })();
 const QS=CONTACTO.code?('?v='+CONTACTO.code):'';
 function itemGA(p){return {item_id:'AMA-'+p.id,item_name:p.name,item_category:p.cat};}
-function medir(ev,d){try{gtag('event',ev,Object.assign({vendedor:CONTACTO.code||'principal',seccion:'vehiculos'},d||{}));}catch(e){} metaEvento(ev,d);}
+function medir(ev,d){try{gtag('event',ev,Object.assign({vendedor:CONTACTO.code||'principal',seccion:'vehiculos'},d||{}));}catch(e){} try{const x=Object.assign({event:ev,vendedor:CONTACTO.code||'principal',seccion:'vehiculos'},d||{});delete x.items;dataLayer.push(x);}catch(e){} metaEvento(ev,d);}
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function waLink(p){return 'https://wa.me/'+CONTACTO.tel+'?text='+encodeURIComponent('Hola, me interesa el '+p.name+' (Ref. '+p.id+'). ¿Me pueden dar precio y disponibilidad?');}
 document.getElementById('toMaq').href='/'+QS;

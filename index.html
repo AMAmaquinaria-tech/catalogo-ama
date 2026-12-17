@@ -540,7 +540,7 @@ const CONTACTO=(function(){
 // ===== Medición (Google Analytics) =====
 function itemGA(p){return {item_id:'AMA-'+p.id,item_name:p.name,item_category:p.cat};}
 document.addEventListener('DOMContentLoaded',()=>{const a=document.getElementById('vehLink'); if(a&&CONTACTO.code) a.href='/vehiculos/?v='+CONTACTO.code;});
-function medir(evento,datos){try{gtag('event',evento,Object.assign({vendedor:CONTACTO.code||'principal'},datos||{}));}catch(e){} metaEvento(evento,datos);}
+function medir(evento,datos){try{gtag('event',evento,Object.assign({vendedor:CONTACTO.code||'principal'},datos||{}));}catch(e){} try{const x=Object.assign({event:evento,vendedor:CONTACTO.code||'principal'},datos||{});delete x.items;dataLayer.push(x);}catch(e){} metaEvento(evento,datos);}
 document.addEventListener('click',e=>{
   const a=e.target.closest&&e.target.closest('a[href]'); if(!a)return;
   const h=a.getAttribute('href')||'', ficha=document.getElementById('det').classList.contains('open')&&detP?itemGA(detP):null;
